@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mahmoud ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="balloons">🎈 🎉 🎈 🎊 🎈</div>
+
+    <h1>HAPPY BIRTHDAY, MAHMOUD! ❤️</h1>
+    <h2>Today is ALL about you!</h2>
+
+    <p>Warning: This website contains excessive amounts of love, embarrassing compliments and Mahmoud jokes. Proceed at your own risk. 😂</p>
+
+    <div class="cake">🎂</div>
+
+    <button onclick="showMessage()">OPEN YOUR SURPRISE 🎁</button>
+
+    <div id="message" class="hidden">
+      <h2>Surprise!! ❤️</h2>
+      <p>To the funniest, most protective, hardworking and sometimes VERY dramatic person we know... HAPPY BIRTHDAY!</p>
+    </div>
+
+    <section>
+      <h2>Let's describe Mahmoud 😂</h2>
+      <div class="qualities">
+        <div>😂 Professional comedian</div>
+        <div>🛡️ Overprotective champion</div>
+        <div>❤️ Secretly emotional</div>
+        <div>🎭 Drama department CEO</div>
+        <div>💪 Hardworking legend</div>
+        <div>💬 Advice machine 24/7</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>THE ICONIC WORDS 🤣</h2>
+      <div class="jokes">
+        <h1>SHIKO!</h1>
+        <h1>MARA3ESH!</h1>
+        <h1>AMAR!</h1>
+      </div>
+      <p>If you know, you KNOW. Nobody can say these words quite like you!</p>
+    </section>
+
+    <section>
+      <h2>A little something from the heart 💌</h2>
+      <p>Mahmoud, sometimes we might not say it enough, but we appreciate you more than you know.</p>
+      <p>Thank you for your jokes, your advice, your protection, your kindness and for always caring in your own special way.</p>
+      <p>You make ordinary moments memorable. Even when you're being strict, dramatic or giving us advice we didn't ask for, we know there's a lot of love behind it.</p>
+      <p>We hope this year brings you endless happiness, success, beautiful memories and everything you've been wishing for.</p>
+      <h2>WE LOVE YOU! ❤️</h2>
+    </section>
+
+    <section>
+      <h2>One last thing... 👀</h2>
+      <p>You are officially getting older. Unfortunately, your jokes are not getting any better. 😂</p>
+      <button onclick="celebrate()">MAKE SOME NOISE 🎉</button>
+      <p id="finalMessage"></p>
+    </section>
+
+    <footer>Made with love, just for Mahmoud. ❤️<br>Best birthday ever! 🎂</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
