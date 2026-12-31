@@ -1,0 +1,129 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffb6d9, #c9b6ff, #aeeaff);
+  color: #49304f;
+  text-align: center;
+  min-height: 100vh;
+  padding: 25px 12px;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: rgba(255,255,255,0.88);
+  padding: 30px 20px;
+  border-radius: 30px;
+  box-shadow: 0 10px 35px rgba(80,30,100,0.2);
+}
+
+h1 {
+  color: #e83e91;
+  margin: 20px 0;
+  animation: pop 1.5s infinite alternate;
+}
+
+h2 {
+  color: #9851bd;
+  margin: 25px 0 15px;
+}
+
+p {
+  line-height: 1.8;
+  margin: 15px auto;
+  font-size: 16px;
+}
+
+.balloons {
+  font-size: 38px;
+  animation: float 2s infinite alternate;
+}
+
+.cake {
+  font-size: 90px;
+  margin: 25px;
+  animation: float 2s infinite alternate;
+}
+
+button {
+  background: linear-gradient(45deg, #ff4fa3, #a45bdf);
+  color: white;
+  border: none;
+  padding: 16px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 20px;
+  box-shadow: 0 5px 15px #d99acb;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+section {
+  background: #fff0f8;
+  padding: 20px;
+  border-radius: 22px;
+  margin: 25px 0;
+}
+
+.qualities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.qualities div {
+  background: white;
+  padding: 18px 10px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px #eed2e9;
+}
+
+.jokes h1 {
+  font-size: 32px;
+  color: #ff559b;
+}
+
+.hidden {
+  display: none;
+  background: #ffe0f0;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+#message:not(.hidden) {
+  display: block;
+  animation: pop 0.6s ease;
+}
+
+#finalMessage {
+  font-size: 23px;
+  font-weight: bold;
+  color: #e83e91;
+}
+
+footer {
+  margin-top: 30px;
+  color: #9851bd;
+  font-weight: bold;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-12px); }
+}
+
+@keyframes pop {
+  from { transform: scale(1); }
+  to { transform: scale(1.04); }
+}
